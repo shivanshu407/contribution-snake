@@ -1,0 +1,11 @@
+{
+  "name": "contribution-snake",
+  "version": "1.0.0",
+  "description": "🐍 Animated SVG snake that eats your GitHub contribution graph",
+  "main": "api/index.js",
+  "author": "shivanshu407",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
